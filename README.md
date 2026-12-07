@@ -1,4 +1,3 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/fda-samd-mcp.html)
 
 # Fda Samd MCP
 
@@ -8,7 +7,6 @@
 mcp-name: io.github.CSOAI-ORG/fda-samd-mcp
 
 # FDA AI/ML SaMD Compliance MCP
-
 
 > **Signed attestations + unlimited audits + email support.**
 > 👉 **[Subscribe at meok.ai](https://meok.ai/pricing)** — instant HMAC signing key + Stripe-managed billing.
@@ -88,8 +86,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
 <!-- mcp-name: io.github.CSOAI-ORG/fda-samd-mcp -->
-
-
 
 ## Configuration
 
